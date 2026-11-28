@@ -1,44 +1,26 @@
+import cardsData from "@/data/cards.json";
 import { Card } from "./types";
 
-// Set this in .env.local — see .env.local.example.
-const SHEETDB_URL = process.env.NEXT_PUBLIC_SHEETDB_URL;
-
-/**
- * Pulls the card pool from SheetDB. Normalizes a couple of response shapes
- * since SheetDB returns a bare array for a plain GET, but wraps it in
- * `{ data: [...] }` when you pass query params like `?sheet=`.
- */
 export async function fetchCardPool(): Promise<Card[]> {
-  if (!SHEETDB_URL) {
-    throw new Error(
-      "Missing NEXT_PUBLIC_SHEETDB_URL. Add it to .env.local — see .env.local.example."
-    );
-  }
-
-  const res = await fetch(SHEETDB_URL);
-  if (!res.ok) {
-    throw new Error(`SheetDB request failed (${res.status})`);
-  }
-
-  const json = await res.json();
-  const rows: unknown[] = Array.isArray(json) ? json : json?.data ?? [];
-
-  return rows.map(normalizeRow);
+  return (cardsData as unknown[]).map(normalizeRow);
 }
 
+// String() so it still works if the JSON has numbers (e.g. "level": 4)
+const s = (v: unknown) => (v == null ? "" : String(v)).trim();
+
 function normalizeRow(row: unknown): Card {
-  const r = row as Record<string, string | undefined>;
+  const r = row as Record<string, unknown>;
   return {
-    card_type: r.card_type ?? "",
-    img: r.img ?? "",
-    name: r.name ?? "",
-    attribute: r.attribute ?? "",
-    level: r.level ?? "",
-    effect: r.effect ?? "",
-    type: r.type ?? "",
-    atk: r.atk ?? "",
-    def: r.def ?? "",
-    is_limited: r.is_limited ?? "",
-    dbook_id: (r.dbook_id ?? "").trim(),
+    card_type: s(r.card_type),
+    img: s(r.img),
+    name: s(r.name),
+    attribute: s(r.attribute),
+    level: s(r.level),
+    effect: String(r.effect ?? ""),
+    type: s(r.type),
+    atk: s(r.atk),
+    def: s(r.def),
+    is_limited: s(r.is_limited),
+    dbook_id: s(r.dbook_id),
   };
 }
