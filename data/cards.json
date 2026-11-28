@@ -13,6 +13,19 @@
     "is_limited": ""
   },
   {
+    "dbook_id": "6141969",
+    "card_type": "trap",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6141969.jpg",
+    "name": "Abyssal March of the Wild Hunt",
+    "attribute": "",
+    "level": "",
+    "effect": "Target 1 Level 4 or lower \"Abyss\" or DARK monster in your GY; Special Summon it.",
+    "type": "",
+    "atk": "",
+    "def": "",
+    "is_limited": ""
+  },
+  {
     "dbook_id": "5985496",
     "card_type": "trap",
     "img": "https://images.duelingbook.com/custom-pics/5900000/5985496.jpg?version=5",
@@ -39,6 +52,19 @@
     "is_limited": ""
   },
   {
+    "dbook_id": "6141977",
+    "card_type": "spell",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6141977.jpg",
+    "name": "Akademiya Graduation",
+    "attribute": "",
+    "level": "",
+    "effect": "Shuffle 2 monsters from your GY to your Deck, then draw 1 card. If you shuffled a \"Sumeru\" monster using this effect, you also gain 1000 LP.",
+    "type": "",
+    "atk": "",
+    "def": "",
+    "is_limited": ""
+  },
+  {
     "dbook_id": "6141623",
     "card_type": "fusion",
     "img": "https://images.duelingbook.com/custom-pics/6100000/6141623.jpg?version=5",
@@ -49,6 +75,19 @@
     "type": "Thunder",
     "atk": "3000",
     "def": "2800",
+    "is_limited": ""
+  },
+  {
+    "dbook_id": "6143158",
+    "card_type": "spell",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6143158.jpg?version=2",
+    "name": "Armor of Hermanubis",
+    "attribute": "",
+    "level": "",
+    "effect": "The equipped monster gains 300 ATK/DEF. If the equipped monster is a \"Sumeru\" monster, it gains 600 ATK/DEF instead.",
+    "type": "Equip",
+    "atk": "",
+    "def": "",
     "is_limited": ""
   },
   {
@@ -114,6 +153,19 @@
     "type": "Psychic",
     "atk": "800",
     "def": "1200",
+    "is_limited": ""
+  },
+  {
+    "dbook_id": "6143236",
+    "card_type": "effect monster",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6143236.jpg?version=2",
+    "name": "Chasca, Hero of Natlan",
+    "attribute": "WIND",
+    "level": "6",
+    "effect": "If this card destroys an opponent's monster by battle: Inflict 500 damage to your opponent.",
+    "type": "Beast-Warrior",
+    "atk": "2100",
+    "def": "1600",
     "is_limited": ""
   },
   {
@@ -195,6 +247,19 @@
     "is_limited": ""
   },
   {
+    "dbook_id": "6143208",
+    "card_type": "effect monster",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6143208.jpg?version=2",
+    "name": "Dehya, Mercenary of Sumeru",
+    "attribute": "FIRE",
+    "level": "4",
+    "effect": "When this card destroys an opponent's monster by battle, inflict 500 damage to your opponent.",
+    "type": "Beast-Warrior",
+    "atk": "1600",
+    "def": "1200",
+    "is_limited": ""
+  },
+  {
     "dbook_id": "5995626",
     "card_type": "xyz",
     "img": "https://images.duelingbook.com/custom-pics/5900000/5995626.jpg?version=3",
@@ -234,6 +299,19 @@
     "is_limited": ""
   },
   {
+    "dbook_id": "6143257",
+    "card_type": "effect monster",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6143257.jpg",
+    "name": "Escoffier, Chef of Fontaine",
+    "attribute": "WATER",
+    "level": "3",
+    "effect": "Once per turn: You can pay 500 LP; then target 1 monster you control, it gains 300 ATK and DEF until the end of this turn.",
+    "type": "Psychic / Tuner",
+    "atk": "1000",
+    "def": "1000",
+    "is_limited": ""
+  },
+  {
     "dbook_id": "5994827",
     "card_type": "effect monster",
     "img": "https://images.duelingbook.com/custom-pics/5900000/5994827.jpg?version=6",
@@ -242,8 +320,8 @@
     "level": "3",
     "effect": "When this card is Summoned: Special Summon 1 \"Ballerina Token\" (Aqua/WATER/Level 1/ ATK 0/DEF 0). You can only use the effect of \"Fatui Agent - Ballerina Odette\" once per turn.",
     "type": "Fairy / Tuner",
-    "atk": "1400",
-    "def": "900",
+    "atk": "1200",
+    "def": "600",
     "is_limited": ""
   },
   {
@@ -455,6 +533,19 @@
     "is_limited": ""
   },
   {
+    "dbook_id": "6143244",
+    "card_type": "effect monster",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6143244.jpg?version=2",
+    "name": "Iansan, Hero of Natlan",
+    "attribute": "DARK",
+    "level": "3",
+    "effect": "Once per turn: You can target 1 monster you control; it gains 500 ATK until the end of this turn.",
+    "type": "Warrior",
+    "atk": "1200",
+    "def": "1000",
+    "is_limited": ""
+  },
+  {
     "dbook_id": "6134608",
     "card_type": "effect monster",
     "img": "https://images.duelingbook.com/custom-pics/6100000/6134608.jpg",
@@ -476,7 +567,7 @@
     "level": "4",
     "effect": "If this card destroys a monster by battle; banish 1 monster from your GY.",
     "type": "Warrior",
-    "atk": "2000",
+    "atk": "1800",
     "def": "200",
     "is_limited": ""
   },
@@ -598,6 +689,45 @@
     "is_limited": "1"
   },
   {
+    "dbook_id": "6143270",
+    "card_type": "effect monster",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6143270.jpg?version=3",
+    "name": "Navia, Mafia Boss of Fontaine",
+    "attribute": "EARTH",
+    "level": "4",
+    "effect": "If you gain or lost LP: You can target 1 Spell/Trap your opponent controls; destroy it.",
+    "type": "Fiend",
+    "atk": "1500",
+    "def": "800",
+    "is_limited": ""
+  },
+  {
+    "dbook_id": "6143192",
+    "card_type": "effect monster",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6143192.jpg",
+    "name": "Nefer, Secrets of Sumeru",
+    "attribute": "EARTH",
+    "level": "4",
+    "effect": "If this card is Summoned; Set 1 \"Hermanubis\" Trap from your Deck to your field face-down (it can be activated this turn).",
+    "type": "Spellcaster",
+    "atk": "1300",
+    "def": "700",
+    "is_limited": ""
+  },
+  {
+    "dbook_id": "6152021",
+    "card_type": "effect monster",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6152021.jpg?version=2",
+    "name": "Neuvillette, Dragon of the Hydro Archon",
+    "attribute": "WATER",
+    "level": "8",
+    "effect": "➊ If you gained or lost LP this turn, you can Special Summon this card from your hand. ➋ If you gain or lose LP: You can return 1 card your opponent controls to the hand. You can only use each effect of \"Neuvillette, Dragon of the Hydro Archon\" once per turn.",
+    "type": "Dragon",
+    "atk": "2800",
+    "def": "2000",
+    "is_limited": ""
+  },
+  {
     "dbook_id": "6141442",
     "card_type": "trap",
     "img": "https://images.duelingbook.com/custom-pics/6100000/6141442.jpg?version=2",
@@ -648,6 +778,19 @@
     "atk": "2800",
     "def": "2100",
     "is_limited": "1"
+  },
+  {
+    "dbook_id": "6141995",
+    "card_type": "effect monster",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6141995.jpg?version=4",
+    "name": "Razor, the Abyss Pup",
+    "attribute": "DARK",
+    "level": "4",
+    "effect": "If this card attacks during the Battle Phase; it gains 200 ATK, until the end of the Battle Phase.",
+    "type": "Beast-Warrior",
+    "atk": "1100",
+    "def": "600",
+    "is_limited": ""
   },
   {
     "dbook_id": "6132993",
@@ -710,7 +853,7 @@
     "level": "4",
     "effect": "Once per turn: You can send 1 \"Abyss\" monster from your Deck to the GY; this card's Level becomes that monster's Level until the end of this turn.",
     "type": "Warrior",
-    "atk": "1700",
+    "atk": "1800",
     "def": "1200",
     "is_limited": ""
   },
@@ -751,6 +894,19 @@
     "type": "Continuous",
     "atk": "",
     "def": "",
+    "is_limited": ""
+  },
+  {
+    "dbook_id": "6143168",
+    "card_type": "effect monster",
+    "img": "https://images.duelingbook.com/custom-pics/6100000/6143168.jpg",
+    "name": "Tighnari, Ranger of Sumeru",
+    "attribute": "EARTH",
+    "level": "4",
+    "effect": "If this card is Normal Summoned: Add 1 Level 4 or lower \"Sumeru\" monster from your Deck to your hand.",
+    "type": "Beast-Warrior",
+    "atk": "1400",
+    "def": "800",
     "is_limited": ""
   },
   {
@@ -798,10 +954,10 @@
     "img": "https://images.duelingbook.com/custom-pics/5900000/5953333.jpg",
     "name": "Wanderer, Vagabond of Sumeru",
     "attribute": "WIND",
-    "level": "5",
+    "level": "4",
     "effect": "When a Spell Card is activated, you can Special Summon this card from your hand. You can only use the effect of \"Wanderer, Vagabond of Sumeru\" once per turn.",
     "type": "Machine",
-    "atk": "2000",
+    "atk": "1700",
     "def": "800",
     "is_limited": ""
   },
@@ -828,7 +984,7 @@
     "effect": "You can add 1 \"Contract\" Trap card from your Deck to your hand. You can only use the effect of \"Yanfei, the Scarlet Adeptus\" once per turn.",
     "type": "Pyro",
     "atk": "1200",
-    "def": "1600",
+    "def": "1400",
     "is_limited": ""
   },
   {
